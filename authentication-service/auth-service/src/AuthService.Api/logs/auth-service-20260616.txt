@@ -26,3 +26,9 @@ Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5433
 [2026-06-16 07:48:23 INF] AuthService API is running at http://0.0.0.0:5156. Health endpoint: http://0.0.0.0:5156/health {"SourceContext":"Program"}
 [2026-06-16 07:52:53 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"205ff5fa-1ce5-4aff-9b72-4f5896a212a0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNMBLQ7HO71U:00000001","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNMBLQ7HO71U"}
 [2026-06-16 07:52:53 INF] HTTP POST /api/v1/auth/login responded 200 in 1534.5740 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNMBLQ7HO71U:00000001","ConnectionId":"0HNMBLQ7HO71U"}
+[2026-06-16 08:10:02 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-16 08:10:02 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-16 08:10:02 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-16 08:10:02 INF] AuthService API is running at http://0.0.0.0:5156. Health endpoint: http://0.0.0.0:5156/health {"SourceContext":"Program"}
+[2026-06-16 08:13:41 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"3fd7cd6b-899c-4881-85f9-ad432f4639d3","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNMBM5RIHVMD:00000001","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNMBM5RIHVMD"}
+[2026-06-16 08:13:41 INF] HTTP POST /api/v1/auth/login responded 200 in 980.6078 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNMBM5RIHVMD:00000001","ConnectionId":"0HNMBM5RIHVMD"}
